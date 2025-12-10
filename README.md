@@ -3,7 +3,7 @@
   <img src="https://pngimg.com/uploads/cat/cat_PNG50490.png" width="180px" />
 </p>
 
-<h1 align="center" style="color:#ffb6c1;">Abirami Karunakaran 🎀</h1>
+<h1 align="center" style="color:#ffb6c1;">Abirami Karunakaran </h1>
 <h3 align="center" style="color:#d87093;">AI & ML Engineer • B.Tech CSE (AI & ML)</h3>
 
 <p align="center">
