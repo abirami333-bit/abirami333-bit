@@ -20,20 +20,6 @@
 
 ---
 
-## 🐱 About Me
-<p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180px"/>
-</p>
-
-- 🎀 AI/ML Developer focused on building clean, meaningful solutions  
-- 🤍 Loves Explainable AI, Reinforcement Learning & Automation  
-- 🌸 Soft aesthetic lover: pink themes, cute cats, minimal UI  
-- 🧠 Enjoys data visualization, dashboards & ML storytelling  
-
----
-
-## 🌸 Featured Projects
-
 ### 🌫 Hybrid Ensemble: AQI & Disease Prediction
 - SVM + GNB  
 - 96.2% accuracy  
@@ -54,36 +40,70 @@
 </p>
 
 ---
+---
 
-### 🪪 AutoVerify — AWS License Verification
-- Textract + Rekognition  
-- S3 → Lambda → DynamoDB  
-- Automated OCR  
-<p align="right">
-  <img src="https://media.giphy.com/media/5Zesu5VPNGJlm/giphy.gif" width="130px"/>
+## 👩‍💻 About Me
+
+Tech explorer passionate about tackling complex, challenging problems and building intelligent, data-driven solutions.  
+I am an AI & Machine Learning undergraduate focused on **predictive modeling, explainable AI, reinforcement learning, and cloud-based automation**.  
+
+I enjoy translating real-world problems into scalable ML systems, designing clean data pipelines, and building dashboards that communicate insights clearly.  
+Actively strengthening my **problem-solving skills through LeetCode** and hands-on project development.
+
+📧 **Email:** abiramikarunakaran7@gmail.com  
+
+---
+
+## 📊 Problem Solving (LeetCode)
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/Abiramisanthi?theme=light&font=Karma&ext=heatmap" />
+</p>
+
+> ✅ This card updates automatically as you solve more problems.
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 Intelligent Air Quality Monitoring & Disease Risk Assessment
+- Hybrid ML system using **SVM, Gaussian Naive Bayes, Random Forest**
+- Achieved **96.2% accuracy** in AQI prediction
+- Integrated **LIME & SHAP** for explainable AI
+- Interactive dashboard built with **Streamlit & Folium**
+
+---
+
+### 🔹 3D Reinforcement Learning Traffic Signal Control (Ambulance Priority)
+- Designed RL agent using **Policy Gradient + Q-Learning**
+- Emergency-aware routing to reduce ambulance delay
+- Simulated real-world traffic scenarios in a 3D environment
+
+---
+
+### 🔹 AutoVerify — AWS-Powered License Verification
+- OCR-based document verification using **Textract & Rekognition**
+- Serverless pipeline: **S3 → Lambda → DynamoDB**
+- Automated identity validation with scalable cloud architecture
+
+---
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,tensorflow,aws,git,github,js,linux" height="48"/>
 </p>
 
 ---
 
-## 🎀 Tech Stack
+## 📈 GitHub Activity
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,aws,git,github,java,js,linux&theme=light" height="50"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=abirami333-bit&show_icons=true&hide_title=true&icon_color=e75480&text_color=444&bg_color=ffffff" width="450"/>
 </p>
 
 ---
 
-## 🌸 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abirami333-bit&show_icons=true&title_color=e75480&icon_color=e75480&text_color=555&bg_color=ffffff" width="450"/>
-</p>
-
----
-
-## 🐾 Cute Cat Goodbye
-<p align="center">
-  <img src="https://media.giphy.com/media/v6aOjy0Qo1fIA/giphy.gif" width="180px"/>
-</p>
-
-<p align="center" style="color:#e75480;">
-Made with 💗 by Princess Abirami
+  <sub>Building intelligent systems with clarity, consistency, and curiosity.</sub>
 </p>
