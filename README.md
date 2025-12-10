@@ -20,28 +20,6 @@
 
 ---
 
-### 🌫 Hybrid Ensemble: AQI & Disease Prediction
-- SVM + GNB  
-- 96.2% accuracy  
-- LIME + SHAP explainability  
-- Streamlit geospatial dashboard  
-<p align="right">
-  <img src="https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" width="140px"/>
-</p>
-
----
-
-### 🚦 3D RL Traffic Signal (Ambulance Priority)
-- Policy Gradient + Q-Learning  
-- 3D simulation  
-- Emergency-aware routing  
-<p align="right">
-  <img src="https://media.giphy.com/media/f9XgHHnPnq9b7wZ0Yg/giphy.gif" width="130px"/>
-</p>
-
----
----
-
 ## 👩‍💻 About Me
 
 Tech explorer passionate about tackling complex, challenging problems and building intelligent, data-driven solutions.  
@@ -60,13 +38,11 @@ Actively strengthening my **problem-solving skills through LeetCode** and hands-
   <img src="https://leetcard.jacoblin.cool/Abiramisanthi?theme=light&font=Karma&ext=heatmap" />
 </p>
 
-> ✅ This card updates automatically as you solve more problems.
-
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 Intelligent Air Quality Monitoring & Disease Risk Assessment
+### ☁️ Intelligent Air Quality Monitoring & Disease Risk Assessment
 - Hybrid ML system using **SVM, Gaussian Naive Bayes, Random Forest**
 - Achieved **96.2% accuracy** in AQI prediction
 - Integrated **LIME & SHAP** for explainable AI
@@ -74,14 +50,14 @@ Actively strengthening my **problem-solving skills through LeetCode** and hands-
 
 ---
 
-### 🔹 3D Reinforcement Learning Traffic Signal Control (Ambulance Priority)
+### 🚦🛣️ 3D Reinforcement Learning Traffic Signal Control (Ambulance Priority)
 - Designed RL agent using **Policy Gradient + Q-Learning**
 - Emergency-aware routing to reduce ambulance delay
 - Simulated real-world traffic scenarios in a 3D environment
 
 ---
 
-### 🔹 AutoVerify — AWS-Powered License Verification
+### 🪪 AutoVerify — AWS-Powered License Verification
 - OCR-based document verification using **Textract & Rekognition**
 - Serverless pipeline: **S3 → Lambda → DynamoDB**
 - Automated identity validation with scalable cloud architecture
@@ -95,15 +71,6 @@ Actively strengthening my **problem-solving skills through LeetCode** and hands-
 </p>
 
 ---
-
-## 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abirami333-bit&show_icons=true&hide_title=true&icon_color=e75480&text_color=444&bg_color=ffffff" width="450"/>
-</p>
-
----
-
 <p align="center">
   <sub>Building intelligent systems with clarity, consistency, and curiosity.</sub>
 </p>
